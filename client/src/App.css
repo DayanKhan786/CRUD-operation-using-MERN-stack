@@ -1,0 +1,12 @@
+body{
+  background-color: aliceblue;
+}
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: 240px; /* space for sidebar */
+  padding: 20px;
+}

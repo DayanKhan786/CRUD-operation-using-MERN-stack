@@ -1,0 +1,36 @@
+.UserTable{
+    width: 100%;
+    margin:50px auto;
+    background-color: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 8px rgba(0, 0,0);
+  
+
+}
+.UserTable table{
+    width: 100%;
+    margin-top: 30px;
+}
+.UserTable table thead th{
+    background-color: rgb(12, 75, 75);
+    color: white;
+}
+
+.UserTable table tbody td{
+    padding:  10px;
+    text-align: center;
+    vertical-align: middle;
+}
+.actionButtons button{
+    margin: 0 10px;
+}
+.noData{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.UserTable table, .UserTable th, .UserTable td{
+    border: 1px solid #514a4a;
+    /* border-collapse: collapse; */
+}
